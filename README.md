@@ -44,7 +44,6 @@ my-portfolio/
 ├── index.html
 ├── style.css
 ├── README.md
-└── images/
 ```
 
 ## Live Demo

@@ -26,6 +26,30 @@ This portfolio highlights my journey as an Information Technology student, my te
 - **Sample Portfolio:** A personal website showcasing my profile and work.
 - **Web Hosting using AWS:** Website hosting using Amazon EC2 and VPC.
 
+## How to Run Locally
+
+1. Clone this repository:
+
+   `git clone https://github.com/rithi7ka/my-portfolio.git`
+
+2. Open the project folder.
+
+3. Open `index.html` in your web browser.
+
+## Project Structure
+
+```text
+my-portfolio/
+│
+├── index.html
+├── style.css
+├── README.md
+└── images/
+```
+
+## Live Demo
+
+Visit the portfolio: https://rithi7ka.github.io/my-portfolio/
 ## Author
 
 Rithika
